@@ -55,7 +55,7 @@ if (loading) return <div className="flex justify-center items-center h-screen">L
 				<div className="container mx-auto px-6 py-8">
 					<div className="relative mb-12">
 						<div className="text-center">
-							<h1 className="text-5xl font-bold text-gray-800 mb-4">Artist Directory</h1>
+							<h1 className="text-5xl font-bold text-gray-800 mb-4">Artist Directory - v1</h1>
 							<p className="text-xl text-gray-600 max-w-2xl mx-auto">
 								Discover amazing artists from around the world. Explore their unique styles and creative journeys.
 							</p>
